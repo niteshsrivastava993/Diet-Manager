@@ -1,0 +1,21 @@
+[
+  {
+    "userId": "usr_1791728118021_1c990",
+    "mealType": "Breakfast",
+    "foodId": "food_oats",
+    "foodName": "Rolled Oats",
+    "foodCategory": "Breakfast",
+    "icon": "🥣",
+    "quantity": 80,
+    "calories": 311,
+    "protein": 13.5,
+    "carbs": 53,
+    "fat": 5.5,
+    "date": "2026-10-11",
+    "time": "02:15 PM",
+    "_id": "meal_1791728118088_x7tc",
+    "createdAt": "2026-10-11T14:15:18.088Z",
+    "updatedAt": "2026-10-11T14:15:18.088Z",
+    "id": "meal_1791728118088_x7tc"
+  }
+]

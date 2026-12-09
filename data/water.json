@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "wtr_1789050639736_g09w6",
+    "id": "wtr_1789050639736_g09w6",
+    "userId": "usr_1789050639708_8x9v4",
+    "amount": 250,
+    "date": "2026-09-10",
+    "time": "02:30 PM",
+    "beverage": "water",
+    "createdAt": "2026-09-10T14:30:39.736Z",
+    "updatedAt": "2026-09-10T14:30:39.736Z"
+  },
+  {
+    "_id": "wtr_1789050639740_6ohw0",
+    "id": "wtr_1789050639740_6ohw0",
+    "userId": "usr_1789050639708_8x9v4",
+    "amount": 500,
+    "date": "2026-09-10",
+    "time": "02:30 PM",
+    "beverage": "water",
+    "createdAt": "2026-09-10T14:30:39.740Z",
+    "updatedAt": "2026-09-10T14:30:39.740Z"
+  },
+  {
+    "_id": "wtr_1789050639745_uvl1q",
+    "id": "wtr_1789050639745_uvl1q",
+    "userId": "usr_1789050639708_8x9v4",
+    "amount": 750,
+    "date": "2026-09-10",
+    "time": "02:30 PM",
+    "beverage": "herbal tea",
+    "createdAt": "2026-09-10T14:30:39.745Z",
+    "updatedAt": "2026-09-10T14:30:39.745Z"
+  },
+  {
+    "_id": "wtr_1789227408976_n7tok",
+    "id": "wtr_1789227408976_n7tok",
+    "userId": "usr_1789227408805_4mwc7",
+    "amount": 500,
+    "date": "2026-09-12",
+    "time": "03:36 PM",
+    "beverage": "water",
+    "createdAt": "2026-09-12T15:36:48.976Z",
+    "updatedAt": "2026-09-12T15:36:48.976Z"
+  }
+]

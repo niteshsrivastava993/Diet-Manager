@@ -1,0 +1,6 @@
+{
+  "name": "Diet Manager",
+  "description": "Tactile Claymorphism Diet & Nutrition Management Application featuring Portal Cards, Meal Planner, Goal Tracking, Water Intake, Exercise Logging, and Visual Reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
